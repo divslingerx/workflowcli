@@ -1,0 +1,15 @@
+{
+  "global": {
+    "outputDirectory": "output",
+    "logLevel": "info",
+    "theme": "default",
+    "dateFormat": "2006-01-02_15-04-05"
+  },
+  "tools": {
+    "CSV Helper": {
+      "defaultDelimiter": ",",
+      "defaultEncoding": "utf-8",
+      "skipHeader": true
+    }
+  }
+}
